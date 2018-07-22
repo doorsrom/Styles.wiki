@@ -6,9 +6,9 @@ The theme has a light and a dark version as well as many accent colors to choose
 <img src="https://raw.githubusercontent.com/windowsexperience/styles/master/preview2.jpg" width="20%" />
 
 **Light Version**  
-
-Coming soon ...  
+_Coming soon ..._  
 
 **Accent colors**  
-Not yet added  
+_Not yet added_  
+
 <img src="https://raw.githubusercontent.com/windowsexperience/styles/master/colors.png" width="40%" />
