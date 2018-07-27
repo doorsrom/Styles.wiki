@@ -1,8 +1,8 @@
 There is currently no easy way to use this theme.  
-You have to copy all drawables, windowstheme.xml, windowstheme_colors.xml and LinkButton.java to your app files. 
+You have to copy all drawables, doorstheme.xml, doorstheme_colors.xml and LinkButton.java to your app files. 
 
-If you did that, you have two base themes which are `WindowsTheme.Light` and `WindowsTheme.Dark` as well as a lot of color options.  
-You can choose your accent color by adding a supported color name, such as `yellow_gold`, to your base theme. Your new theme name is `WindowsTheme.Light.yellow_gold`.
+If you did that, you have two base themes which are `DoorsTheme.Light` and `DoorsTheme.Dark` as well as a lot of color options.  
+You can choose your accent color by adding a supported color name, such as `yellow_gold`, to your base theme. Your new theme name is `DoorsTheme.Light.yellow_gold`.
 
 ### Supported Accent Colors
 Color | Value
