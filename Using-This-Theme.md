@@ -9,7 +9,7 @@ Color | Value
 --- | --- 
 `yellow_gold` | #FFB900
 `gold` | #FF8C00
-`orange_bright` | #FF8C00
+`orange_bright` | #F7630C
 `orange_dark` | #CA5010
 `rust` | #DA3B01
 `pale_rust` | #EF6950
