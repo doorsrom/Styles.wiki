@@ -1,6 +1,13 @@
+### Installing The Theme
 There is currently no easy way to use this theme.  
-You have to copy all drawables, all colors, doorstheme.xml, doorstheme_colors.xml and LinkButton.java to your app files. 
+You have to copy the `res-doorstheme` directory into your `/app/src/main` folder and add the following code like this to your `build.gradle(Module: app)`. 
+```
+sourceSets {
+    main.res.srcDirs += ['src/main/res-doorstheme']
+}
+```  
 
+### Using The Theme
 If you did that, you have two base themes which are `DoorsTheme.Light` and `DoorsTheme.Dark` as well as a lot of color options.  
 You can choose your accent color by adding a supported color name, such as `yellow_gold`, to your base theme. Your new theme name is `DoorsTheme.Light.yellow_gold`.
 
