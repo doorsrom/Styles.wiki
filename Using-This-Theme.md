@@ -1,6 +1,6 @@
 ### Installing The Theme
 There is currently no easy way to use this theme.  
-You have to copy the `res-doorstheme` directory into your `/app/src/main` folder and add the following code like this to your `build.gradle(Module: app)`. 
+You have to copy the [`res-doorstheme`](https://github.com/doorsrom/Styles/tree/master/app/src/main/res-doorstheme) directory into your [`/app/src/main`](https://github.com/doorsrom/Styles/tree/master/app/src/main) folder and add the following code like [this](https://github.com/doorsrom/Styles/blob/master/app/build.gradle#L20) to your [`build.gradle(Module: app)`](https://github.com/doorsrom/Styles/blob/master/app/build.gradle). 
 ```
 sourceSets {
     main.res.srcDirs += ['src/main/res-doorstheme']
