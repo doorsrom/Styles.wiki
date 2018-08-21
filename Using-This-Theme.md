@@ -12,6 +12,13 @@ After that you can finally start using the theme.
 
 ### Using The Theme
 If you did that, you have two base themes which are `DoorsTheme.Light` and `DoorsTheme.Dark` as well as a lot of color options.  
+##### Recommended Method
+- Download, build and install this app on your phone
+- Choose your color accent and mode in the app
+- Apply the theme with the values set before by calling `DoorsTheme.checkTheme(this)`, `DoorsTheme.checkDialogTheme(this)` or `DoorsTheme.checkNoActionBarTheme(this)`
+
+IMPORTANT: Functions have to be called before `super.onCreate(savedInstanceState)`!  
+##### Alternative Method
 You can choose your accent color by adding a supported color name, such as `yellow_gold`, to your base theme. Your new theme name is `DoorsTheme.Light.yellow_gold`.
 
 ### Supported Accent Colors
