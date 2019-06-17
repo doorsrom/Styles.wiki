@@ -1,7 +1,7 @@
 ### Installing The Theme
 You can install this theme by adding the submodule like this:  
 ```
-$ git submodule add https://github.com/doorsrom/design
+$ git submodule add -b master https://github.com/doorsrom/design
 ```  
 You then need to change the line `include ':app'` to `include ':app', ':design:android:DoorsTheme'` in your [`settings.gradle`](https://github.com/doorsrom/Styles/blob/master/settings.gradle).  
 After that add the line `implementation project(path: ':design:android:DoorsTheme')` to your [`build.gradle(Module: app)`](https://github.com/doorsrom/Styles/blob/master/app/build.gradle).  
