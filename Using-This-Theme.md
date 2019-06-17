@@ -1,14 +1,11 @@
 ### Installing The Theme
-There is currently no easy way to use this theme.  
-You have to copy the [`res-doorstheme`](https://github.com/doorsrom/Styles/tree/master/app/src/main/res-doorstheme) directory and the [`java-doorstheme`](https://github.com/doorsrom/Styles/tree/master/app/src/main/java-doorstheme) directory into your [`/app/src/main`](https://github.com/doorsrom/Styles/tree/master/app/src/main) folder and add the following code like [this](https://github.com/doorsrom/Styles/blob/master/app/build.gradle#L5) to your [`build.gradle(Module: app)`](https://github.com/doorsrom/Styles/blob/master/app/build.gradle). 
+You can install this theme by adding the submodule like this:  
 ```
-sourceSets {
-    main.java.srcDirs += 'src/main/java-doorstheme'
-    main.res.srcDirs += 'src/main/res-doorstheme'
-}
+$ git submodule add https://github.com/doorsrom/design
 ```  
-When you have done that you have to adjust the package names in the [`java-doorstheme`](https://github.com/doorsrom/Styles/tree/master/app/src/main/java-doorstheme) directory.  
-After that you can finally start using the theme.
+You then need to change the line `include ':app'` to `include ':app', ':design:android:DoorsTheme'` in your [`settings.gradle`](https://github.com/doorsrom/Styles/blob/master/settings.gradle).  
+After that add the line `implementation project(path: ':design:android:DoorsTheme')` to your [`build.gradle(Module: app)`](https://github.com/doorsrom/Styles/blob/master/app/build.gradle).  
+Now you can finally start using the theme.
 
 ### Using The Theme
 If you did that, you have two base themes which are `DoorsTheme.Light` and `DoorsTheme.Dark` as well as a lot of color options.  
